@@ -1,0 +1,24 @@
+<form method="POST">
+
+<input
+type="text"
+name="city"
+placeholder="Enter City">
+
+<button>Search</button>
+
+</form>
+
+{% if weather %}
+
+<h2>{{ weather.city }}</h2>
+
+<p>Temperature : {{ weather.temp }} °C</p>
+
+<p>Humidity : {{ weather.humidity }}%</p>
+
+<p>Weather : {{ weather.description }}</p>
+
+<p>Wind : {{ weather.wind }} km/h</p>
+
+{% endif %}
