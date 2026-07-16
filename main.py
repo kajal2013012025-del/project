@@ -1,20 +1,18 @@
-class Student:
+class BankAccount:
 
-    def __init__(self, roll, name, course):
-
-        self.roll = roll
+    def __init__(self, name, balance):
         self.name = name
-        self.course = course
+        self.balance = balance
 
-    def details(self):
+    def deposit(self, amount):
+        self.balance += amount
 
-        print(self.roll)
-
-        print(self.name)
-
-        print(self.course)
+    def show(self):
+        print(self.balance)
 
 
-student = Student(1, "Kajal", "Python")
+acc = BankAccount("Kajal", 10000)
 
-student.details()
+acc.deposit(5000)
+
+acc.show()
